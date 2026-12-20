@@ -15,9 +15,8 @@ total = sum(numbers)
 print("Sum of the list:", total)
 ```
 ## Output
-```
-Sum of the list: 150
-```
+<img width="1196" height="118" alt="image" src="https://github.com/user-attachments/assets/ffd8bcc3-ccf1-4417-917b-9b1f994fd247" />
+
 ## Result
 Thus, the Python program to calculate the sum of a list of numbers using the built-in sum() function was successfully executed, and the output was verified.
 
